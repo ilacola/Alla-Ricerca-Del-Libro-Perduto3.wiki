@@ -1,9 +1,14 @@
 # Dati e persistenza
+
 I dati persistenti sono di due tipi, con ruoli e luoghi diversi.
-Tipo	Cos'è	Dove sta	Chi lo gestisce
-Definizione dei mondi	Mappe, mostri, trappole, tesori: i dati fissi scritti dall'autore	`src/main/resources/mondi/*.json` (nel progetto)	`CaricatoreMondo` / `CaricatoreMondoJson`
-Salvataggio della partita	Il progresso del giocatore, che cambia mentre si gioca	`~/.alla-ricerca-del-libro-perduto/salvataggio.json` (cartella utente)	`RepositoryPartita` / `GestoreSalvataggi`
+
+| Tipo | Cos'è | Dove sta | Chi lo gestisce |
+| :--- | :--- | :--- | :--- |
+| **Definizione dei mondi** | Mappe, mostri, trappole, tesori: i dati fissi scritti dall'autore | `src/main/resources/mondi/*.json` (nel progetto) | `CaricatoreMondo` / `CaricatoreMondoJson` |
+| **Salvataggio della partita** | Il progresso del giocatore, che cambia mentre si gioca | `~/.alla-ricerca-del-libro-perduto/salvataggio.json` (cartella utente) | `RepositoryPartita` / `GestoreSalvataggi` |
+
 Il formato scelto è JSON: leggibile e modificabile a mano, letto in Java con la libreria Gson.
+
 ### Definizione di un mondo
 Esempio (estratto di `sotterranei.json`):
 ```json
